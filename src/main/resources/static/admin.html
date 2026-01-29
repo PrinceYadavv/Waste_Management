@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard - Waste Pickup</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f6f8;
+    }
+
+    header, footer {
+      background: #1565c0;
+      color: white;
+      padding: 15px 30px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 22px;
+    }
+
+    .container {
+      padding: 30px;
+    }
+
+    h2 {
+      color: #333;
+    }
+
+    input, button {
+      padding: 10px;
+      margin: 5px 0;
+      width: 250px;
+    }
+
+    button {
+      background: #1565c0;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #0d47a1;
+    }
+
+    pre {
+      background: #fff;
+      padding: 15px;
+      border-radius: 5px;
+      overflow: auto;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 13px;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>🛠 Waste Pickup System — Admin Dashboard</h1>
+</header>
+
+<div class="container">
+
+  <h2>Pending Pickups</h2>
+  <button onclick="loadPending()">Load Pending Pickups</button>
+  <pre id="pendingList"></pre>
+
+  <hr>
+
+  <h2>Assign Vehicle</h2>
+  <input id="pickupId" placeholder="Pickup ID"><br>
+  <input id="vehicleId" placeholder="Vehicle ID"><br>
+  <button onclick="assignVehicle()">Assign Vehicle</button>
+
+  <hr>
+
+  <h2>Complete Pickup</h2>
+  <input id="completePickupId" placeholder="Pickup ID"><br>
+  <button onclick="completePickup()">Complete Pickup</button>
+
+</div>
+
+<footer>
+  <p><strong>Waste Pickup System — Admin Panel</strong></p>
+  <p>Operational control & logistics management</p>
+  <p>© 2026 Waste Pickup | Admin Access</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
